@@ -9,25 +9,23 @@
             <nav>
             <a href="" class="headerNavBtn">Главная</a>
             <a href="" class="headerNavBtn">Каталог</a>
-            <a href="" class="headerNavBtn">Корзина</a>
             </nav>
             <div class="headerSearchBlock">
+                <img src="../assets/img/icons/searchIcon.png" alt="">
                 <input type="text">
             </div>
             <div class="headerCartBlock">
                 <a href="">
                     <img src="../assets/img/icons/cartIcon.webp" alt="">
-                    <p>Корзина</p>
                 </a>
             </div>
             <section class="headerUserDependant">
                 <div class="headerGuest">
                     <button class="headerLoginBtn">Вход</button>
-                    <button class="headerRegisterBtn">Регистрация</button>
                 </div>
                 <div class="headerRegisteredUser">
-                    <button class="headerPersonalRedirect"></button>
-                    <button class="headerLogoutBtn"></button>
+                    <button class="headerPersonalRedirectBtn headerNavBtn">Личный кабинет</button>
+                    <button class="headerLogoutBtn headerNavBtn">Выход</button>
                 </div>
             </section>
         </section>
@@ -48,18 +46,18 @@ header {
     align-items: center;
 }
 .headerTitleBlock {
-    width: 4%;
+    width: 5%;
     justify-content: space-evenly;
     display: flex;
     align-items: center;
     img {
-      width: 60px;
+      width: 80px;
       height: 60px;
     }
     p {
         color: forestgreen;
         font-weight: 600;
-        font-size: large;
+        font-size: x-large;
     }
 }
 nav {
@@ -67,24 +65,39 @@ nav {
   flex-direction: row;
   justify-self: center;
   justify-content: center;
-  width: 25%;
+  width: 10%;
   height: 100%;
-  .headerNavBtn {
-    width: 100px;
+}
+.headerNavBtn {
+    cursor: pointer;
+    width: 120px;
     height: 100%;
     border-radius: 4px;
     text-align: center;
     align-content: center;
-  }
-  .headerNavBtn:hover {
+    background-color: white;
+    border: none;
+}
+.headerNavBtn:hover {
     background:linear-gradient(rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.1));
-  }
 }
 .headerSearchBlock {
-    width: 20%;
+    width: 25%;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    img {
+        height: 25px;
+        width: 25px;
+        filter: opacity(0.3);
+    }
     input {
         min-width: 200px;
         width: 100%;
+        height: 35px;
+        border-radius: 10px;
+        border: none;
+        background-color: rgb(245, 245, 245);
     }
 }
 .headerCartBlock {
@@ -100,28 +113,42 @@ nav {
         flex-direction: row;
         justify-content: space-evenly;
         align-items: center;
-        width: 120px;
+        width: 60px;
     }
-
+}
+.headerCartBlock:hover {
+    background: linear-gradient(rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.1));
 }
 .headerUserDependant {
+    width: 160px;
     height: 100%;
     align-content: center;
-    .headerGuest {
-        display: flex;
-        gap: 10px;
-        width: 100%;
-        button {
-            border: none;
-            background-color: white;
-            width: 100px;
-            height: 40px;
-            border-radius: 5px;
-        }
-    }
-    .headerRegisteredUser {
-        display: none;
-    }
+}
+.headerGuest {
+    display: flex;
+    display: none;
+    height: 100%;
+    width: 166px;
+    justify-content: center;
+    justify-content: space-evenly;
+}
+.headerLoginBtn {
+    background-color: green;
+    height: 80%;
+    width: 100px;
+    color: white;
+    align-self: center;
+    border: none;
+    border-radius: 5px;
+
+}
+.headerRegisteredUser {
+    display: flex;
+    height: 100%;
+    gap: 10px;
+    width: 166px;
+    justify-content: center;
+    justify-content: space-evenly;
 }
 
 </style>
