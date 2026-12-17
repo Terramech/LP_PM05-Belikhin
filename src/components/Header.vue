@@ -15,11 +15,11 @@
                 <input type="text">
             </div>
             <div class="headerCartBlock">
-                <a href="">
+                <router-link to="AccountPage" href="">
                     <img src="../assets/img/icons/cartIcon.webp" alt="">
                     <p>Корзина</p>
                     <div class="headerCartCounter">3</div>
-                </a>
+                </router-link>
             </div>
             <section class="headerUserDependant">
                 <div class="headerGuest">
@@ -27,12 +27,12 @@
                     <router-link to="/register" class="headerRegisterBtn">Регистрация</router-link>
                 </div>
                 <div class="headerRegisteredUser" style="display: none;">
-                    <button class="headerPersonalBtn">
+                    <router-link to="/AccountPage" class="headerPersonalBtn">
                         <img src="../assets/img/icons/personIcon.webp" alt="">
-                    </button>
-                    <button class="headerLogoutBtn">
+                    </router-link>
+                    <router-link to="/" class="headerLogoutBtn">
                         <img src="../assets/img/icons/doorIcon.webp" alt="">
-                    </button>
+                    </router-link>
                 </div>
             </section>
         </section>

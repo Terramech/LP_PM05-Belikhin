@@ -2,7 +2,7 @@
 <template>
     <article class="error404Message">
         <h1>Ошибка 404: Страница не найдена</h1>
-        <button>Вернуться на главную</button>
+        <router-link to="/" class="errorPageReturnBtn">Вернуться на главную</router-link>
     </article>
     
         
@@ -17,7 +17,8 @@
     align-content: center;
     width: 100%;
     height: 100%;
-    button {
+     .errorPageReturnBtn {
+        display: inline-flex;
         cursor: pointer;
         background-color: forestgreen;
         color: white;

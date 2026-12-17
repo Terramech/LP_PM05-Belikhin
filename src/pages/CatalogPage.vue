@@ -87,6 +87,7 @@ import ProductCardCatalog from '@/components/ProductCardCatalog.vue';
     background: rgb(241, 241, 241);
     margin-bottom: 50px;
     border-radius: 15px;
+    overflow: hidden;
     
     img {
         width: 100%;
