@@ -14,6 +14,7 @@
 </template>
 <style scoped>
 .productCard {
+    box-sizing: border-box;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -27,18 +28,20 @@
     background: rgb(241, 241, 241);
 }
 div {
-    margin-top: 5px;
-    height: 25px;
+    margin-top: auto;
+    height: 35px;
     width: 200px;
     align-items: center;
     display: flex;
     justify-content: space-between;
     border-radius: 5px;
+    padding-bottom: 5px;
 }
 button {
     height: 35px;
     width: 45%;
-    background-color: rgb(255, 255, 255);
+    background-color: forestgreen;
+    color: white;
     border: none;
     box-shadow: 0 1px 2px 0px rgba(0, 0, 0, 0.25);
     border-radius: 5px;
@@ -67,7 +70,7 @@ img {
     border-radius: 5px;
     height: 160px;
     width: 200px;
-    background-size:contain;
+    object-fit: cover;
     border: none;
 }
 </style>

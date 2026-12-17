@@ -26,10 +26,10 @@
             </article>
                 <span class="registrationCheckbox"><input type="checkbox">Принимаю соглашение на обработку персональных данных</span>
                 <span class="registrationCheckbox"><input type="checkbox">Хочу получать новостную рассылку на электронную почту</span>
-            <button>Зарегистрироваться</button>
+            <router-link to="/" class="registrationBtn">Зарегистрироваться</router-link>
         </form>
         <a href="" class="optionalText">Уже есть аккаунт?</a>
-        <button style="background: white; color: black;">Войти</button>
+        <router-link to="/login" class="loginRedirectBtn">Войти</router-link>
     </section>
 </template>
 <style scoped>
@@ -62,17 +62,22 @@ form {
     font-size: smaller;
     filter: opacity(0.5);
 }
-button {
+.registrationBtn, .loginRedirectBtn {
+    display: flex;
     border: none;
+    justify-content: center;
+    align-items: center;
     border-radius: 10px;
     width: 200px;
     height: 40px;
-    background-color: forestgreen;
-    color: white;
     box-shadow: 0px 1px 2px 1px rgba(0, 0, 0, 0.25);
     cursor: pointer;
 }
-button:hover {
+.registrationBtn {
+    background-color: forestgreen;
+    color: white;
+}
+.registrationBtn:hover {
     box-shadow: none;
     filter: brightness(0.95);
 }

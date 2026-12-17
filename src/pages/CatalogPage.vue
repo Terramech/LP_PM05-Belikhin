@@ -3,13 +3,13 @@ import ProductCardCatalog from '@/components/ProductCardCatalog.vue';
 </script>
 <template>
     <section class="promoBanner">
-        <img src="" alt="">
+        <img src="../assets/img/promo/banner_template.jpeg" alt="">
     </section>
     <section class="catalogRoot">
         <section class="productCatalogTopBar">
             <section class="ProductCatalogSortingBtn">
+                <img src="" alt="">
                 <select>
-                    <img src="" alt="">
                     <option value="">По умолчанию</option>
                     <option value="">Сначала дешевые</option>
                     <option value="">Сначала дорогие</option>
@@ -22,44 +22,48 @@ import ProductCardCatalog from '@/components/ProductCardCatalog.vue';
         </section>
         <section class="catalogFilters">
             <article class="filter">
-                <img src="" alt="">
+                <img src="../assets/img/icons/catalog_filters/icon_grocery.png" alt="">
                 <p>Бакалея</p>
             </article>
             <article class="filter">
-                <img src="" alt="">
+                <img src="../assets/img/icons/catalog_filters/icon_snacks.png" alt="">
+                <p>Снеки</p>
+            </article>
+            <article class="filter">
+                <img src="../assets/img/icons/catalog_filters/icon_breakfast.png" alt="">
                 <p>Завтраки</p>
             </article>
             <article class="filter">
-                <img src="" alt="">
+                <img src="../assets/img/icons/catalog_filters/icon_dinner.png" alt="">
                 <p>Обеды</p>
             </article>
             <article class="filter">
-                <img src="" alt="">
-                Фаст-фуд
+                <img src="../assets/img/icons/catalog_filters/icon_fast_food.png" alt="">
+                <p>Фаст-фуд</p>
             </article>
             <article class="filter">
-                <img src="" alt="">
-                Шоколад и конфеты
+                <img src="../assets/img/icons/catalog_filters/icon_choco.png" alt="">
+                <p>Шоколад и конфеты</p>
             </article>
             <article class="filter">
-                <img src="" alt="">
-                Кондитерские изделия
+                <img src="../assets/img/icons/catalog_filters/icon_pastry.png" alt="">
+                <p>Кондитерские изделия</p>
             </article>
             <article class="filter">
-                <img src="" alt="">
-                Напитки
+                <img src="../assets/img/icons/catalog_filters/icon_beverage.png" alt="">
+                <p>Напитки</p>
             </article>
             <article class="filter">
-                <img src="" alt="">
-                Выпечка
+                <img src="../assets/img/icons/catalog_filters/icon_bakery.png" alt="">
+                <p>Выпечка</p>
             </article>
             <article class="filter">
-                <img src="" alt="">
-                овощи, фрукты, ягоды
+                <img src="../assets/img/icons/catalog_filters/icon_vegetables.png" alt="">
+                <p>Овощи, фрукты, ягоды</p>
             </article>
             <article class="filter">
-                <img src="" alt="">
-                <p>Орехи</p>
+                <img src="../assets/img/icons/catalog_filters/icon_diary.png" alt="">
+                <p>Молочная продукция</p>
             </article>
         </section>
         <section class="productCatalog">
@@ -82,14 +86,18 @@ import ProductCardCatalog from '@/components/ProductCardCatalog.vue';
     height: 400px;
     background: rgb(241, 241, 241);
     margin-bottom: 50px;
-    background-repeat: repeat-x;
     border-radius: 15px;
+    
+    img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
 }
 .catalogRoot {
     width: 90%;
     display: grid;
     grid-template-columns: 250px auto;
-    place-items: center;
     gap: 50px;
 }
 .catalogFilters {
@@ -121,9 +129,10 @@ import ProductCardCatalog from '@/components/ProductCardCatalog.vue';
         border-radius: 100%;
         width: 40px;
         height: 40px;
+        background-color: rgb(241, 241, 241);
     }
     p {
-        
+        margin: 0;
     }
 }
 .productCatalog {
@@ -146,32 +155,48 @@ import ProductCardCatalog from '@/components/ProductCardCatalog.vue';
     display: flex;
     align-items: center;
     gap: 10px;
+    width: 400px;
+    height: 35px;
+    border-radius: 10px;
+    border: none;
+    background-color: rgb(245, 245, 245);
     img { 
         width: 25px;
         height: 25px;
         filter: opacity(0.3);
     }
     input {
-        width: 400px;
-        height: 35px;
-        border-radius: 10px;
+        background: transparent;
+        width: 100%;
+        height: 100%;
         border: none;
-        background-color: rgb(245, 245, 245);
+        outline: none;
         font-size: larger;
     }
+}
+.productCatalogSearch:focus-within {
+    background-color: white;
+    border: 1px solid forestgreen;
 }
 .ProductCatalogSortingBtn {
     display: flex;
     gap: 25px;
     select {
+        background-color: forestgreen;
         cursor: pointer;
         height: 35px;
         width: 160px;
-        background-color: white;
+        color: white;
         border-radius: 10px;
         border: none;
         box-shadow: 1px 1px 1px 0px rgba(0, 0, 0, 0.25);
+        outline: none;
     }
+}
+.ProductCatalogSortingBtn select:focus {
+    border: none;
+    color: white;
+    background-color: forestgreen ;
 }
 .productCatalogGrid {
     width: 100%;

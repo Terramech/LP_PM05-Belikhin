@@ -17,7 +17,7 @@
             </article>
             <button>Войти</button>
         </form>
-        <a href="" class="optionalText">Забыли пароль?</a>
+        <a href="/account_restoration" class="optionalText">Забыли пароль?</a>
         <a href="" class="optionalText">Нет аккаунта?</a>
     </section>
 </template>
