@@ -17,15 +17,22 @@
             <div class="headerCartBlock">
                 <a href="">
                     <img src="../assets/img/icons/cartIcon.webp" alt="">
+                    <p>Корзина</p>
+                    <div class="headerCartCounter">3</div>
                 </a>
             </div>
             <section class="headerUserDependant">
                 <div class="headerGuest">
                     <button class="headerLoginBtn">Вход</button>
+                    <button class="headerRegisterBtn"></button>
                 </div>
                 <div class="headerRegisteredUser">
-                    <button class="headerPersonalRedirectBtn headerNavBtn">Личный кабинет</button>
-                    <button class="headerLogoutBtn headerNavBtn">Выход</button>
+                    <button class="headerPersonalBtn">
+                        <img src="../assets/img/icons/personIcon.webp" alt="">
+                    </button>
+                    <button class="headerLogoutBtn">
+                        <img src="../assets/img/icons/doorIcon.webp" alt="">
+                    </button>
                 </div>
             </section>
         </section>
@@ -36,17 +43,19 @@ header {
     width: 100%;
     height: 60px;
     box-shadow: 0 0 2px 0px rgba(0, 0, 0, 0.25);
+    font-size: large;
 }
 .headerContent {
     width: 98%;
     height: 100%;
     display: flex;
+    gap: 25px;
     justify-self: center;
     justify-content: space-between;
     align-items: center;
 }
 .headerTitleBlock {
-    width: 5%;
+    width: 180px;
     justify-content: space-evenly;
     display: flex;
     align-items: center;
@@ -82,8 +91,9 @@ nav {
     background:linear-gradient(rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.1));
 }
 .headerSearchBlock {
-    width: 25%;
     display: flex;
+    flex: 1;
+    max-width: 50%;
     align-items: center;
     gap: 10px;
     img {
@@ -103,18 +113,33 @@ nav {
 .headerCartBlock {
     height: 100%;
     a {
+        gap: 10px;
         border-radius: 5px;
         height: 100%;
-        img {
-            width: 20px;
-            height: 20px;
-        }
         display: flex;
         flex-direction: row;
         justify-content: space-evenly;
         align-items: center;
-        width: 60px;
+        width: auto;
+        img {
+            width: 20px;
+            height: 20px;
+        }
+        
     }
+}
+.headerCartCounter {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    translate: -30px 5px;
+    width: 12px;
+    height: 12px;
+    background: forestgreen;
+    border-radius: 100%;
+    color: white;
+    font-size: 12px;
 }
 .headerCartBlock:hover {
     background: linear-gradient(rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.1));
@@ -133,22 +158,50 @@ nav {
     justify-content: space-evenly;
 }
 .headerLoginBtn {
-    background-color: green;
+    background-color: rgb(24, 104, 24);
     height: 80%;
     width: 100px;
     color: white;
     align-self: center;
     border: none;
     border-radius: 5px;
-
 }
 .headerRegisteredUser {
     display: flex;
+    align-items: center;
     height: 100%;
     gap: 10px;
     width: 166px;
     justify-content: center;
     justify-content: space-evenly;
+}
+.headerPersonalBtn {
+    cursor: pointer;
+    border: none;
+    border-radius: 100%;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    height: 40px;
+    width: 40px;
+    img {
+        background-size: contain;
+        height: 101%;
+    }
+}
+.headerLogoutBtn {
+    cursor: pointer;
+    border: none;
+    border-radius: 100%;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    height: 30px;
+    width: 30px;
+    img {
+        background-size: contain;
+        height: 101%;
+    }
 }
 
 </style>

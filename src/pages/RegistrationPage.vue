@@ -13,10 +13,6 @@
                 <input type="text">
             </article>
             <article class="registrationFormTextField">
-                <label for="">Номер телефона</label>
-                <input type="text">
-            </article>
-            <article class="registrationFormTextField">
                 <label for="">Пароль</label>
                 <input type="text">
             </article>
@@ -24,12 +20,16 @@
                 <label for="">Подтверждение пароля</label>
                 <input type="text">
             </article>
+            <article class="registrationFormTextField">
+                <label for="">Номер телефона</label>
+                <input type="text">
+            </article>
                 <span class="registrationCheckbox"><input type="checkbox">Принимаю соглашение на обработку персональных данных</span>
-                
                 <span class="registrationCheckbox"><input type="checkbox">Хочу получать новостную рассылку на электронную почту</span>
             <button>Зарегистрироваться</button>
         </form>
         <a href="" class="optionalText">Уже есть аккаунт?</a>
+        <button style="background: white; color: black;">Войти</button>
     </section>
 </template>
 <style scoped>
@@ -44,10 +44,13 @@
     box-shadow: 0px 1px 2px 1px rgba(0, 0, 0, 0.25);
     border: none;
     border-radius: 15px;
+    gap: 5px;
+    padding: 10px;
 }
 form {
     height: 80%;
-    width: 75%;
+    max-width: 440px;
+    width: auto;
     display: flex;
     align-self: center;
     justify-self: center;
@@ -64,7 +67,8 @@ button {
     border-radius: 10px;
     width: 200px;
     height: 40px;
-    background-color: white;
+    background-color: forestgreen;
+    color: white;
     box-shadow: 0px 1px 2px 1px rgba(0, 0, 0, 0.25);
     cursor: pointer;
 }

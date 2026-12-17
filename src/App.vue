@@ -3,6 +3,8 @@ import Header from './components/Header.vue';
 import CatalogPage from './pages/CatalogPage.vue';
 import RegistrationPage from './pages/RegistrationPage.vue';
 import AuthorizationPage from './pages/AuthorizationPage.vue';
+import ErrorPageForbidden from './pages/ErrorPageForbidden.vue';
+import ErrorPageNotFound from './pages/ErrorPageNotFound.vue';
 </script>
 <template>
   <Header>
@@ -10,9 +12,11 @@ import AuthorizationPage from './pages/AuthorizationPage.vue';
   </Header>
   <main>
     <div style="margin-top: 50px;"></div>
-    <CatalogPage />
-    <!-- <RegistrationPage /> -->
+    <!-- <CatalogPage /> -->
+    <RegistrationPage />
      <!-- <AuthorizationPage /> -->
+      <!-- <ErrorPageForbidden/> -->
+
   </main>
   <footer>
 

@@ -2,11 +2,11 @@
 </script>
 <template>
     <article class="productCard">
-        <img src="../assets/img/dishes/tefteli.webp" alt="">
-        <h3>title</h3>
-        <p>Desc</p>
+        <img src="" alt=" " class="productCardUnloaded">
+        <h3 class="productCardUnloaded"></h3>
+        <p class="productCardUnloaded"></p>
         <div>
-            <p>99,99р</p>
+            <h5 class="productCardUnloaded"></h5>
             <button>В корзину</button>
         </div>
         
@@ -17,42 +17,57 @@
     display: flex;
     flex-direction: column;
     align-items: center;
-    justify-content: space-between;
-    height: 300px;
+    height: 340px;
     width: 220px;
     border-radius: 10px;
     box-shadow: 0 1px 2px 0px rgba(0, 0, 0, 0.25);
+    gap: 5px;
 }
 .productCardUnloaded {
     background: rgb(241, 241, 241);
 }
 div {
-    height: 50px;
-    width: 100%;
+    margin-top: 5px;
+    height: 25px;
+    width: 200px;
     align-items: center;
     display: flex;
-    justify-content: space-evenly;
+    justify-content: space-between;
+    border-radius: 5px;
 }
 button {
     height: 35px;
-    width: 40%;
+    width: 45%;
     background-color: rgb(255, 255, 255);
     border: none;
     box-shadow: 0 1px 2px 0px rgba(0, 0, 0, 0.25);
     border-radius: 5px;
 }
-
 p {
-    width: 40%;
+    margin: 0;
+    width: 200px;
+    height: 30%;
+}
+h5 {
+    align-content: center;
+    width: 45%;
+    text-align: center;
+    border-radius: 5px;
+    height: 35px;
+
 }
 h3 {
+    height: 20px;
     margin: 0;
+    border-radius: 5px;
+    width: 200px;
+    text-align: center;
 }
 img {
-    box-shadow: 1px 1px 2px 0px rgba(0, 0, 0, 0.25);
     border-radius: 5px;
     height: 160px;
     width: 200px;
     background-size:contain;
+    border: none;
 }
 </style>
