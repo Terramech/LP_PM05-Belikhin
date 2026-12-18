@@ -1,0 +1,42 @@
+[
+    {
+        "id": 1,
+        "name": "Pepperoni Pizza",
+        "description": "Classic 30 cm pizza with mozzarella cheese, rich tomato sauce, and crispy pepperoni slices.",
+        "price": 649,
+        "image": "/images/pepperoni-pizza.png",
+        "amount": 1
+    },
+    {
+        "id": 2,
+        "name": "Double Cheeseburger",
+        "description": "Two juicy beef patties, melted cheddar cheese, pickles, fresh onions, and signature burger sauce.",
+        "price": 200,
+        "image": "/images/double-cheeseburger.png",
+        "amount": 2
+    },
+    {
+        "id": 3,
+        "name": "Philadelphia Roll",
+        "description": "8 pieces of sushi roll with fresh Atlantic salmon, cream cheese, cucumber, and seasoned rice.",
+        "price": 60,
+        "image": "/images/philadelphia-roll.png",
+        "amount": 6
+    },
+    {
+        "id": 4,
+        "name": "Chicken Caesar Salad",
+        "description": "Grilled chicken breast, crisp romaine lettuce, cherry tomatoes, parmesan, croutons, and Caesar dressing.",
+        "price": 180,
+        "image": "/images/caesar-salad.png",
+        "amount": 2
+    },
+    {
+        "id": 5,
+        "name": "Berry Lemonade",
+        "description": "Refreshing homemade sparkling lemonade infused with fresh raspberries and mint (500 ml).",
+        "price": 90,
+        "image": "/images/berry-lemonade.png",
+        "amount": 8
+    }
+]

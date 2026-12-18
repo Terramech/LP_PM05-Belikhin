@@ -3,34 +3,46 @@ import ProductCardCatalog from '@/components/ProductCardCatalog.vue';
 import {ref} from "vue"
 
 const products = ref([
-    {
-        id: 0,
-        name: "t1",
-        description: "fswf",
-        price: 178.52,
-        image: "",
-    },
-        {
-        id: 1,
-        name: "t2",
-        description: "awfasdf",
-        price: 178.53,
-        image: "",
-    },
-    {
-        id: 2,
-        name: "t3",
-        description: "fghjk",
-        price: 11,
-        image: "",
-    },
-    {
-        id: 3,
-        name: "t4",
-        description: "edf",
-        price: 15,
-        image: "",
-    },
+  {
+    "id": 1,
+    "name": "Pepperoni Pizza",
+    "description": "Classic 30 cm pizza with mozzarella cheese, rich tomato sauce, and crispy pepperoni slices.",
+    "price": 649,
+    "image": "/images/pepperoni-pizza.png",
+    "category": "fast_food"
+  },
+  {
+    "id": 2,
+    "name": "Double Cheeseburger",
+    "description": "Two juicy beef patties, melted cheddar cheese, pickles, fresh onions, and signature burger sauce.",
+    "price": 420,
+    "image": "/images/double-cheeseburger.png",
+    "category": "fast_food"
+  },
+  {
+    "id": 3,
+    "name": "Philadelphia Roll",
+    "description": "8 pieces of sushi roll with fresh Atlantic salmon, cream cheese, cucumber, and seasoned rice.",
+    "price": 530,
+    "image": "/images/philadelphia-roll.png",
+    "category": "fast_food"
+  },
+  {
+    "id": 4,
+    "name": "Chicken Caesar Salad",
+    "description": "Grilled chicken breast, crisp romaine lettuce, cherry tomatoes, parmesan, croutons, and Caesar dressing.",
+    "price": 380,
+    "image": "/images/caesar-salad.png",
+    "category": "vegetables"
+  },
+  {
+    "id": 5,
+    "name": "Berry Lemonade",
+    "description": "Refreshing homemade sparkling lemonade infused with fresh raspberries and mint (500 ml).",
+    "price": 190,
+    "image": "/images/berry-lemonade.png",
+    "category": "beverage"
+  }
 ]);
 
 </script>

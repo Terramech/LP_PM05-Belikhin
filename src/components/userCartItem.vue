@@ -1,75 +1,118 @@
-<script setup></script>
+<script setup>
+import {ref, computed} from 'vue'
+
+const props = defineProps({
+    id: Number,
+    name: String,
+    description: String,
+    price: Number,
+    image: String,
+    amount: Number
+})
+const cartSum = computed(() => {return props.price * props.amount})
+const emits = defineEmits(['addOne', 'removeOne', 'deleteItem'])
+</script>
 <template>
     <article class="userCartItemData">
         <section class="cartItemInfo">
-            <img src="" alt="">
-            <h2>name</h2>
-            <p>desc</p>
+            <img :src="image" alt="">
+            <h2>{{name}}</h2>
+            <p>{{description}}</p>
         </section>
         <section class="cartItemComputable">
-            <p class="cartItemSum">sum</p>
-            <button class="cartItemDelete">X</button>
-            <p class="cartItemPricePer1">desc</p>
+            <p class="cartItemSum">{{cartSum}}р. за</p>
+            <button class="cartItemDelete" v-on:click="emit('deleteItem')">X</button>
+            <p class="cartItemPricePer1">{{price}}р. шт.</p>
             <div class="cartItemAmount">
-                <button>-</button>
-                <input type="text" placeholder="amount">
-                <button>+</button>
+                <button v-on:click="$emit('removeOne')">-</button>
+                <input type="text" :value="props.amount" placeholder="0">
+                <button v-on:click="$emit('addOne')">+</button> шт.
             </div>
-            
         </section>
     </article>
 </template>
 <style scoped>
 .userCartItemData {
-    padding: 10px;
+    background-color: white;
+    box-sizing: content-box;
     border-radius: 10px;
     display: flex;
     align-items: center;
-    justify-content: space-between;
-    width: 95%;
-    height: 80px;
+    align-self: center;
+    justify-content: start;
+    width: 98%;
+    min-height: 100px;
     box-shadow: 2px 0px 1px 0px rgba(0, 0, 0, 0.25);
 }
 .cartItemInfo {
+    flex: 1;
     align-self: center;
     display: grid;
-    place-items: center;
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: 80px 1fr;
     img {
         grid-row: span 2;
         width: 80px;
         height: 80px;
+        object-fit: cover;
+        align-self: center
+    }
+    h2 {
+        margin: 0;
     }
 }
 .cartItemComputable {
     place-items: center;
     height: 100%;
     display: grid;
-    grid-template-rows: repeat(3, 33%);
+    grid-template-rows: repeat(3, 1fr);
     grid-template-columns: repeat(2, 80px);
 }
 .cartItemDelete {
+    justify-self: end;
     grid-row: 1;
     grid-column: 2;
     width: 30px;
     height: 30px;
 }
 .cartItemSum {
+    margin: 0;
+    justify-self: start;
+    grid-column: 1;
     grid-row: 3;
+    font-weight: 700; 
+    font-size: 16px; 
+    color: rgb(24, 104, 24);
 }
 .cartItemPricePer1 {
+    color: rgb(120, 120, 120);
+    font-size: 13px;
     grid-column: 2;
+    margin: 0;
 }
 .cartItemAmount {
-    grid-column: span 2;
+    grid-column: 2;
     grid-row: 3;
     display: flex;
     flex-direction: row;
     align-items: center;
-    height: 20px;
+    height: 28px;
+    width: auto;
+    justify-content: space-between;
     input {
-        width: 20px;
+        text-align: center;
+        width: 15px;
+        border: none;
+        color: forestgreen;
+        font-weight: 600;
+        font-size: large;
     }
-    width: 60px;
+    button {
+        cursor: pointer;
+        background: forestgreen;
+        color: white;
+        border: none;
+        border-radius: 4px;
+    }
+    
 }
 </style>

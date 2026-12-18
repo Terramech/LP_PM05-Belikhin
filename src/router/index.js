@@ -13,6 +13,7 @@ import AdminProductControl from '../pages/admin/AdminProductControl.vue'
 import UserOrdersPage from '@/pages/account/userOrdersPage.vue'
 import AccountAbout from '@/pages/account/AccountAbout.vue'
 import UserCartPage from '@/pages/account/UserCartPage.vue'
+import AccountDeliverer from '@/pages/account/AccountDeliverer.vue'
 
 const routes = [
   {
@@ -34,6 +35,10 @@ const routes = [
       {
         path: 'orders',
         component: UserOrdersPage
+      },
+      {
+        path: 'delivery_account',
+        component: AccountDeliverer
       }
     ]
   },

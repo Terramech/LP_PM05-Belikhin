@@ -14,7 +14,7 @@ const props = defineProps({
         <h3 class="productCardUnloaded"> {{ name}}</h3>
         <p class="productCardUnloaded">{{ description }}</p>
         <div>
-            <h5 class="productCardUnloaded">{{ price }}</h5>
+            <h5 class="productCardUnloaded">{{ price }} р.</h5>
             <button>В корзину</button>
         </div>
         

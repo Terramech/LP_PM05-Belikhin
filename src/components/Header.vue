@@ -1,4 +1,5 @@
 <script setup>
+import UserCartPage from "@/pages/account/UserCartPage.vue";
 import {ref} from "vue"
 const user = ref(
     {
@@ -6,6 +7,7 @@ const user = ref(
         role: "user",
     }
 )
+let cartItems = 5;
 
 </script>
 <template>
@@ -28,7 +30,7 @@ const user = ref(
                 <router-link to="/user/cart">
                     <img src="../assets/img/icons/cartIcon.webp" alt="">
                     <p>Корзина</p>
-                    <div class="headerCartCounter">3</div>
+                    <div class="headerCartCounter">{{cartItems}}</div>
                 </router-link>
             </div>
             <section class="headerUserDependant">
