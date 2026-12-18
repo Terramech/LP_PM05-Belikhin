@@ -1,4 +1,13 @@
-<script setup></script>
+<script setup>
+import {ref} from "vue"
+const user = ref(
+    {
+        name: "test1",
+        role: "user",
+    }
+)
+
+</script>
 <template>
     <header>
         <section class="headerContent">
@@ -9,28 +18,29 @@
             <nav>
                 <router-link to="/" class="headerNavBtn">Главная</router-link>
                 <router-link to="/" class="headerNavBtn">Каталог</router-link>
+                <router-link to="/about" class="headerNavBtn">О нас</router-link>
             </nav>
             <div class="headerSearchBlock">
                 <img src="../assets/img/icons/searchIcon.png" alt="">
                 <input type="text">
             </div>
             <div class="headerCartBlock">
-                <router-link to="AccountPage" href="">
+                <a href="">
                     <img src="../assets/img/icons/cartIcon.webp" alt="">
                     <p>Корзина</p>
                     <div class="headerCartCounter">3</div>
-                </router-link>
+                </a>
             </div>
             <section class="headerUserDependant">
-                <div class="headerGuest">
+                <div v-if="user.role == 'guest'" class="headerGuest">
                     <router-link to="/login" class="headerLoginBtn">Вход</router-link>
                     <router-link to="/register" class="headerRegisterBtn">Регистрация</router-link>
                 </div>
-                <div class="headerRegisteredUser" style="display: none;">
-                    <router-link to="/AccountPage" class="headerPersonalBtn">
+                <div v-else class="headerRegisteredUser"">
+                    <router-link to="/user" class="headerPersonalBtn">
                         <img src="../assets/img/icons/personIcon.webp" alt="">
                     </router-link>
-                    <router-link to="/" class="headerLogoutBtn">
+                    <router-link to="/" v-on:click="user.role = 'guest'" class="headerLogoutBtn">
                         <img src="../assets/img/icons/doorIcon.webp" alt="">
                     </router-link>
                 </div>

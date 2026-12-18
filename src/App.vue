@@ -1,5 +1,12 @@
 <script setup>
 import Header from './components/Header.vue';
+const user = defineProps({
+    name: String,
+    role: String,
+})
+
+const roles = ["admin", "deliverer", "user", "guest"]
+
 </script>
 <template>
   <Header>

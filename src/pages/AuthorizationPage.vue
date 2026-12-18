@@ -27,12 +27,15 @@
     flex-direction: column;
     align-items: center;
     justify-content: space-evenly;
-    width: 420px;
-    height: 350px;
+    width: 520px;
+    height: 650px;
     background-color: rgb(255, 255, 255);
     box-shadow: 0px 1px 2px 1px rgba(0, 0, 0, 0.25);
     border: none;
     border-radius: 15px;
+    h3 {
+        font-size: 32px;
+    }
 }
 form {
     height: 60%;
@@ -51,8 +54,8 @@ form {
 button {
     border: none;
     border-radius: 10px;
-    width: 200px;
-    height: 40px;
+    width: 300px;
+    height: 50px;
     background-color: white;
     box-shadow: 0px 1px 2px 1px rgba(0, 0, 0, 0.25);
     cursor: pointer;
@@ -63,11 +66,12 @@ button:hover {
 }
 .authorizationFormTextField {
     width: 100%;
-    font-size: small;
+    font-size: larger;
     input {
         background-color: rgb(245, 245, 245);
-        height: 22px;
+        height: 28px;
         width: 100%;
+        font-size: 20px;
         border: none;
         border-radius: 5px;
     }

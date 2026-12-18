@@ -1,12 +1,20 @@
 <script setup>
+import {ref} from "vue"
+const props = defineProps({
+    id: Number,
+    name: String,
+    description: String,
+    price: Number,
+    image: String
+})
 </script>
 <template>
     <article class="productCard">
-        <img src="" alt=" " class="productCardUnloaded">
-        <h3 class="productCardUnloaded"></h3>
-        <p class="productCardUnloaded"></p>
+        <img :src="image" alt=" " class="productCardUnloaded">
+        <h3 class="productCardUnloaded"> {{ name}}</h3>
+        <p class="productCardUnloaded">{{ description }}</p>
         <div>
-            <h5 class="productCardUnloaded"></h5>
+            <h5 class="productCardUnloaded">{{ price }}</h5>
             <button>В корзину</button>
         </div>
         
@@ -38,6 +46,7 @@ div {
     padding-bottom: 5px;
 }
 button {
+    cursor: pointer;
     height: 35px;
     width: 45%;
     background-color: forestgreen;

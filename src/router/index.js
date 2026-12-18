@@ -6,36 +6,69 @@ import AuthorizationPage from '../pages/AuthorizationPage.vue'
 import RegistrationPage from '../pages/RegistrationPage.vue'
 import ErrorPageForbidden from '../pages/ErrorPageForbidden.vue'
 import ErrorPageNotFound from '../pages/ErrorPageNotFound.vue'
+import AdminPanel from '../pages/adminPanel.vue'
+import AdminStats from '../pages/admin/AdminStats.vue'
+import AdminOrderControl from '../pages/admin/AdminOrderControl.vue'
+import AdminProductControl from '../pages/admin/AdminProductControl.vue'
+import UserOrdersPage from '@/pages/account/userOrdersPage.vue'
+import AccountAbout from '@/pages/account/AccountAbout.vue'
+import UserCartPage from '@/pages/account/UserCartPage.vue'
 
 const routes = [
   {
     path: '/',
-    name: 'Catalog',
     component: CatalogPage
   },
   {
-    path: '/account',
-    name: 'Account',
-    component: AccountPage
+    path: '/user',
+    component: AccountPage,
+    children: [
+      {
+        path: '/user',
+        component: AccountAbout,
+      },
+      {
+        path: 'cart',
+        component: UserCartPage,
+      },
+      {
+        path: 'orders',
+        component: UserOrdersPage
+      }
+    ]
   },
   {
     path: '/login',
-    name: 'Authorization',
     component: AuthorizationPage
   },
   {
     path: '/register',
-    name: 'Registration',
     component: RegistrationPage
   },
   {
+      path: '/admin',
+      component: AdminPanel,
+      children: [
+        {
+          path: '/admin',
+          component: AdminStats,
+        },
+        {
+          path: 'product_control',
+          component: AdminProductControl,
+        },
+        {
+          path: 'order_control',
+          component: AdminOrderControl,
+        },
+      ],
+  },
+  {
     path: '/forbidden',
-    name: 'Forbidden',
     component: ErrorPageForbidden
   },
   {
     path: '/:pathMatch(.*)*',
-    name: 'NotFound',
     component: ErrorPageNotFound
   }
 ]

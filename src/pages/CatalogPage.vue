@@ -1,5 +1,23 @@
 <script setup>
 import ProductCardCatalog from '@/components/ProductCardCatalog.vue';
+import {ref} from "vue"
+
+const products = ref([
+    {
+        id: 0,
+        name: "t1",
+        description: "",
+        price: 0,
+        image: "",
+    },
+        {
+        id: 1,
+        name: "t2",
+        description: "",
+        price: 0,
+        image: "",
+    },
+]);
 </script>
 <template>
     <section class="promoBanner">
@@ -68,14 +86,13 @@ import ProductCardCatalog from '@/components/ProductCardCatalog.vue';
         </section>
         <section class="productCatalog">
             <section class="productCatalogGrid">
-                <ProductCardCatalog/>
-                <ProductCardCatalog/>
-                <ProductCardCatalog/>
-                <ProductCardCatalog/>
-                <ProductCardCatalog/>
-                <ProductCardCatalog/>
-                <ProductCardCatalog/>
-                <ProductCardCatalog/>
+                <ProductCardCatalog v-for="product in products" 
+                :key="product.id"
+                :name="product.name"
+                :description="product.description"
+                :price="product.price"
+                :image="product.image"/>
+
             </section>
         </section>
     </section>
