@@ -6,18 +6,33 @@ const products = ref([
     {
         id: 0,
         name: "t1",
-        description: "",
-        price: 0,
+        description: "fswf",
+        price: 178.52,
         image: "",
     },
         {
         id: 1,
         name: "t2",
-        description: "",
-        price: 0,
+        description: "awfasdf",
+        price: 178.53,
+        image: "",
+    },
+    {
+        id: 2,
+        name: "t3",
+        description: "fghjk",
+        price: 11,
+        image: "",
+    },
+    {
+        id: 3,
+        name: "t4",
+        description: "edf",
+        price: 15,
         image: "",
     },
 ]);
+
 </script>
 <template>
     <section class="promoBanner">
@@ -27,10 +42,10 @@ const products = ref([
         <section class="productCatalogTopBar">
             <section class="ProductCatalogSortingBtn">
                 <img src="" alt="">
-                <select>
-                    <option value="">По умолчанию</option>
-                    <option value="">Сначала дешевые</option>
-                    <option value="">Сначала дорогие</option>
+                <select id="sortingOption">
+                    <option value="default">По умолчанию</option>
+                    <option value="priceAscend">Сначала дешевые</option>
+                    <option value="priceDescend"">Сначала дорогие</option>
                 </select>
             </section>
             <section class="productCatalogSearch">

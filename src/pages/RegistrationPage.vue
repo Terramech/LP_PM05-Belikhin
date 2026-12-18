@@ -1,7 +1,19 @@
 <script setup>
+import ErrorPopup from '@/components/ErrorPopup.vue';
+import {ref} from "vue"
+let register = (name, email, password, passwordConfirm, phoneNumber, checkbox1) => {
+    if (name.length == 0) {
+
+    }
+}
+const error = ref({
+    message: ""
+})
 </script>
 <template>
     <section class="registrationBlock">
+        <ErrorPopup v-if="!register()"
+         />
         <h3>Регистрация</h3>
         <form action="">
             <article class="registrationFormTextField">
@@ -26,7 +38,7 @@
             </article>
                 <span class="registrationCheckbox"><input type="checkbox">Принимаю соглашение на обработку персональных данных</span>
                 <span class="registrationCheckbox"><input type="checkbox">Хочу получать новостную рассылку на электронную почту</span>
-            <router-link to="/" class="registrationBtn">Зарегистрироваться</router-link>
+            <button v-on:click="register()" class="registrationBtn">Зарегистрироваться</button>
         </form>
         <a href="" class="optionalText">Уже есть аккаунт?</a>
         <router-link to="/login" class="loginRedirectBtn">Войти</router-link>

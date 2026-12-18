@@ -25,11 +25,11 @@ const user = ref(
                 <input type="text">
             </div>
             <div class="headerCartBlock">
-                <a href="">
+                <router-link to="/user/cart">
                     <img src="../assets/img/icons/cartIcon.webp" alt="">
                     <p>Корзина</p>
                     <div class="headerCartCounter">3</div>
-                </a>
+                </router-link>
             </div>
             <section class="headerUserDependant">
                 <div v-if="user.role == 'guest'" class="headerGuest">
@@ -51,7 +51,7 @@ const user = ref(
 <style scoped>
 header {
     width: 100%;
-    height: 60px;
+    height: 75px;
     box-shadow: 0 0 2px 0px rgba(0, 0, 0, 0.25);
     font-size: large;
 }
@@ -99,7 +99,7 @@ nav {
     border: none;
 }
 .headerNavBtn:hover {
-    background:linear-gradient(rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.1));
+    background:rgba(0, 0, 0, 0.05);
 }
 .headerSearchBlock {
     display: flex;
@@ -164,7 +164,7 @@ nav {
     font-size: 12px;
 }
 .headerCartBlock:hover {
-    background: linear-gradient(rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.1));
+    background: rgba(0, 0, 0, 0.1);
 }
 .headerUserDependant {
     width: auto;
@@ -187,7 +187,7 @@ nav {
     align-items: center;
     width: 100px;
     background-color: rgb(24, 104, 24);
-    height: 80%;
+    height: 60%;
     color: white;
     border: none;
     border-radius: 5px;
@@ -199,7 +199,7 @@ nav {
     width: 100px;
     border: 1px solid forestgreen;
     background-color: white;
-    height: 80%;
+    height: 60%;
     width: 100px;
     color: forestgreen;
     border-radius: 5px;
@@ -220,11 +220,13 @@ nav {
     overflow: hidden;
     display: flex;
     justify-content: center;
-    height: 40px;
-    width: 40px;
+    align-items: center;
+    width: 120px;
+    height: 100%;
     img {
         background-size: contain;
-        height: 101%;
+        height: 25px;
+        width: 25px;
     }
 }
 .headerLogoutBtn {
@@ -234,8 +236,8 @@ nav {
     overflow: hidden;
     display: flex;
     justify-content: center;
-    height: 30px;
-    width: 30px;
+    height: 25px;
+    width: 25px;
     img {
         background-size: contain;
         height: 101%;

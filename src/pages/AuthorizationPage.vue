@@ -1,4 +1,7 @@
-<script setup></script>
+<script setup>
+import ErrorPopup from '@/components/ErrorPopup.vue';
+import { ref } from 'vue';
+</script>
 <template>
     <section class="authorizationBlock">
         <h3>Вход</h3>
@@ -10,15 +13,13 @@
             <article class="authorizationFormTextField">
                 <label for="">Пароль</label>
                 <input type="text">
+                <a href="/account_restoration" class="optionalText">Забыли пароль?</a>
             </article>
-            <article class="authorizationFormTextField">
-                <label for="">Подтверждение пароля</label>
-                <input type="text">
-            </article>
-            <button>Войти</button>
+            
+            <button class="loginBtn">Войти</button>
         </form>
-        <a href="/account_restoration" class="optionalText">Забыли пароль?</a>
         <a href="" class="optionalText">Нет аккаунта?</a>
+        <button class="registrationBtn">Зарегистрироваться</button>
     </section>
 </template>
 <style scoped>
@@ -28,7 +29,7 @@
     align-items: center;
     justify-content: space-evenly;
     width: 520px;
-    height: 650px;
+    height: 550px;
     background-color: rgb(255, 255, 255);
     box-shadow: 0px 1px 2px 1px rgba(0, 0, 0, 0.25);
     border: none;
@@ -59,6 +60,10 @@ button {
     background-color: white;
     box-shadow: 0px 1px 2px 1px rgba(0, 0, 0, 0.25);
     cursor: pointer;
+}
+.loginBtn {
+    background-color: forestgreen;
+    color: white;
 }
 button:hover {
     box-shadow: none;
