@@ -1,18 +1,10 @@
 <script setup>
 import ErrorPopup from '@/components/ErrorPopup.vue';
 import {ref} from "vue"
-let register = (name, email, password, passwordConfirm, phoneNumber, checkbox1) => {
-    if (name.length == 0) {
-
-    }
-}
-const error = ref({
-    message: ""
-})
 </script>
 <template>
     <section class="registrationBlock">
-        <ErrorPopup v-if="!register()"
+        <ErrorPopup"
          />
         <h3>Регистрация</h3>
         <form action="">

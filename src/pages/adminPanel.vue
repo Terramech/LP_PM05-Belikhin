@@ -28,6 +28,7 @@
     margin-bottom: 50px;
 }
 .adminNavBtn {
+    font-size: 20px;
     width: auto;
     height: 30px;
 }

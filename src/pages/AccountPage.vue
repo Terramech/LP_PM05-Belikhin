@@ -1,12 +1,11 @@
 <script setup>
-import App from '../App.vue'
 </script>
 <template>
     <section class="userInfo">
         <section class="userNav">
             <router-link to="/user" class="userNavBtn">Об аккаунте</router-link>
             <router-link to="/user/cart" class="userNavBtn">Корзина</router-link>
-            <router-link to="/user/orderHistory" class="userNavBtn">Мои заказы</router-link>
+            <router-link to="/user/orders" class="userNavBtn">Мои заказы</router-link>
             <router-link to="/user/settings" class="userNavBtn">Настройки</router-link>
             <router-link v-if="true" to="/user/delivery_account" class="userNavBtn">Доставки</router-link>
             <router-link v-if="true" to="/admin" class="userNavBtn">Админ-панель</router-link>

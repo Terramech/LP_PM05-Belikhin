@@ -12,11 +12,15 @@ let cartItems = 5;
 </script>
 <template>
     <header>
-        <section class="headerContent">
-                <router-link to="/" class="headerTitleBlock">
-                    <img src="../assets/img/icons/icon.webp" alt="">
-                    <p>Караван</p>
-                </router-link>
+        <section class="headerSection">
+            <router-link to="/" class="headerTitleBlock">
+                <img src="../assets/img/icons/icon.webp" alt="">
+                <p>Караван</p>
+            </router-link>
+            <section class="headerContent">
+                <button class="burgerNav">
+                    <img src="" alt="">=
+                </button>
             <nav>
                 <router-link to="/" class="headerNavBtn">Главная</router-link>
                 <router-link to="/" class="headerNavBtn">Каталог</router-link>
@@ -30,22 +34,23 @@ let cartItems = 5;
                 <router-link to="/user/cart">
                     <img src="../assets/img/icons/cartIcon.webp" alt="">
                     <p>Корзина</p>
-                    <div class="headerCartCounter">{{cartItems}}</div>
-                </router-link>
-            </div>
-            <section class="headerUserDependant">
-                <div v-if="user.role == 'guest'" class="headerGuest">
-                    <router-link to="/login" class="headerLoginBtn">Вход</router-link>
-                    <router-link to="/register" class="headerRegisterBtn">Регистрация</router-link>
-                </div>
-                <div v-else class="headerRegisteredUser"">
-                    <router-link to="/user" class="headerPersonalBtn">
-                        <img src="../assets/img/icons/personIcon.webp" alt="">
-                    </router-link>
-                    <router-link to="/" v-on:click="user.role = 'guest'" class="headerLogoutBtn">
-                        <img src="../assets/img/icons/doorIcon.webp" alt="">
+                <div class="headerCartCounter">{{cartItems}}</div>
                     </router-link>
                 </div>
+                <section class="headerUserDependant">
+                    <div v-if="user.role == 'guest'" class="headerGuest">
+                        <router-link to="/login" class="headerLoginBtn">Вход</router-link>
+                        <router-link to="/register" class="headerRegisterBtn">Регистрация</router-link>
+                    </div>
+                    <div v-else class="headerRegisteredUser"">
+                        <router-link to="/user" class="headerPersonalBtn">
+                            <img src="../assets/img/icons/personIcon.webp" alt="">
+                        </router-link>
+                        <router-link to="/" v-on:click="user.role = 'guest'" class="headerLogoutBtn">
+                            <img src="../assets/img/icons/doorIcon.webp" alt="">
+                        </router-link>
+                    </div>
+                </section>
             </section>
         </section>
     </header>
@@ -53,22 +58,32 @@ let cartItems = 5;
 <style scoped>
 header {
     width: 100%;
-    height: 75px;
+    min-height: 75px;
+    height: auto;
     box-shadow: 0 0 2px 0px rgba(0, 0, 0, 0.25);
     font-size: large;
+}
+.headerSection {
+    width: 98%;
+    height: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: spa;
+
 }
 .headerContent {
     width: 98%;
     height: 100%;
     display: flex;
-    gap: 25px;
     justify-self: center;
     justify-content: space-between;
     align-items: center;
 }
 .headerTitleBlock {
-    width: 180px;
-    justify-content: space-evenly;
+    height: 60px;
+    justify-content: center;
+    gap: 10px;
     display: flex;
     align-items: center;
     img {
@@ -99,6 +114,15 @@ nav {
     align-content: center;
     background-color: white;
     border: none;
+}
+.burgerNav {
+    cursor: pointer;
+    display: none;
+    height: 30px;
+    width: 30px;
+    background-color: transparent;
+    border: none;
+    font-size: 30px;
 }
 .headerNavBtn:hover {
     background:rgba(0, 0, 0, 0.05);
@@ -135,9 +159,9 @@ nav {
     background-color: white;
 }
 .headerCartBlock {
-    height: 100%;
+    height: 40px;
+    width: 40px;
     a {
-        gap: 10px;
         border-radius: 5px;
         height: 100%;
         display: flex;
@@ -157,7 +181,7 @@ nav {
     justify-content: center;
     align-items: center;
     position: absolute;
-    translate: -30px 5px;
+    translate: 0px 8px;
     width: 15px;
     height: 15px;
     background: forestgreen;
@@ -177,7 +201,7 @@ nav {
     display: flex;
     height: 100%;
     width: auto;
-    gap: 10px;
+    gap: auto;
     align-items: center;
     justify-content: space-evenly;
 
@@ -198,11 +222,10 @@ nav {
     display: flex;
     justify-content: center;
     align-items: center;
-    width: 100px;
+    width: 60px;
     border: 1px solid forestgreen;
     background-color: white;
     height: 60%;
-    width: 100px;
     color: forestgreen;
     border-radius: 5px;
 }
@@ -210,9 +233,8 @@ nav {
     display: flex;
     align-items: center;
     height: 100%;
-    gap: 10px;
+    gap: 0px;
     width: 166px;
-    justify-content: center;
     justify-content: space-evenly;
 }
 .headerPersonalBtn {
@@ -223,8 +245,8 @@ nav {
     display: flex;
     justify-content: center;
     align-items: center;
-    width: 120px;
-    height: 100%;
+    width: 40px;
+    height: 40px;
     img {
         background-size: contain;
         height: 25px;
@@ -245,5 +267,35 @@ nav {
         height: 101%;
     }
 }
+@media (max-width: 1000px) {
+    nav {
+        display: none;
+    }
+    .burgerNav {
+    display: inline;
+    }
+    .headerCartBlock p {
+        display: none;
+    }
+    .headerCartCounter {
+        translate: 10px 10px;
+    }
+}
+@media (max-width: 660px) {
+    .headerSection {
+        flex-direction: column;
+    }
+    .headerTitleBlock {
+        width: 100%;
+    }
+    .headerSearchBlock {
+        flex: 0;
+        width: 40px;
+        background-color: transparent;
+        input {
+            display: none;
+        }
+    }
 
+}
 </style>

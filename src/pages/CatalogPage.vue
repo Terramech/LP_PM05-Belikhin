@@ -53,13 +53,16 @@ const products = ref([
     <section class="catalogRoot">
         <section class="productCatalogTopBar">
             <section class="ProductCatalogSortingBtn">
-                <img src="" alt="">
                 <select id="sortingOption">
                     <option value="default">По умолчанию</option>
                     <option value="priceAscend">Сначала дешевые</option>
                     <option value="priceDescend"">Сначала дорогие</option>
                 </select>
+                <select id="catalogCategorySelector">
+                    <option value="">Бакалея</option>
+                </select>
             </section>
+
             <section class="productCatalogSearch">
                 <img src="../assets/img/icons/searchIcon.png" alt="">
                 <input type="text">
@@ -159,8 +162,9 @@ const products = ref([
     border-radius: 5px;
     align-self: flex-start;
     padding: 5px 0px 5px 0px;
-
-
+}
+#catalogCategorySelector {
+    display: none;
 }
 .filter {
     display: flex;
@@ -248,5 +252,29 @@ const products = ref([
     display: grid;
     gap: 10px;
     grid-template-columns: repeat(auto-fit, 220px);
+}
+@media (max-width: 780px) {
+    .catalogRoot {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .productCatalogGrid {
+        justify-content: center;
+    }
+    .catalogFilters {
+        display: none;
+    }
+}
+@media (max-width: 510px) {
+    .productCatalogTopBar {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        flex-flow: column-reverse;
+    }
+    #catalogCategorySelector {
+        display: inline;
+    }
 }
 </style>

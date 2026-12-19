@@ -25,7 +25,7 @@ const routes = [
     component: AccountPage,
     children: [
       {
-        path: '/user',
+        path: '',
         component: AccountAbout,
       },
       {

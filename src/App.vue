@@ -5,7 +5,7 @@ const user = defineProps({
     role: String,
 })
 
-const roles = ["admin", "deliverer", "user", "guest"]
+// const roles = ["admin", "deliverer", "user", "guest"]
 
 </script>
 <template>
