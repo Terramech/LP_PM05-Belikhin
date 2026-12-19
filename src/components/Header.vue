@@ -62,6 +62,8 @@ header {
     height: auto;
     box-shadow: 0 0 2px 0px rgba(0, 0, 0, 0.25);
     font-size: large;
+    display: flex;
+    justify-content: center;
 }
 .headerSection {
     width: 98%;
@@ -69,7 +71,7 @@ header {
     display: flex;
     flex-direction: row;
     align-items: center;
-    justify-content: spa;
+    gap: 25px;
 
 }
 .headerContent {
@@ -107,7 +109,7 @@ nav {
 }
 .headerNavBtn {
     cursor: pointer;
-    width: 120px;
+    width: auto;
     height: 100%;
     border-radius: 4px;
     text-align: center;
@@ -128,6 +130,7 @@ nav {
     background:rgba(0, 0, 0, 0.05);
 }
 .headerSearchBlock {
+    margin-left: auto;
     display: flex;
     flex: 1;
     max-width: 30%;
@@ -159,9 +162,11 @@ nav {
     background-color: white;
 }
 .headerCartBlock {
+    margin-left: auto;
     height: 40px;
-    width: 40px;
+    width: auto;
     a {
+        gap: 10px;
         border-radius: 5px;
         height: 100%;
         display: flex;
@@ -181,7 +186,7 @@ nav {
     justify-content: center;
     align-items: center;
     position: absolute;
-    translate: 0px 8px;
+    translate: -30px 8px;
     width: 15px;
     height: 15px;
     background: forestgreen;
@@ -201,10 +206,9 @@ nav {
     display: flex;
     height: 100%;
     width: auto;
-    gap: auto;
+    gap: 5px;
     align-items: center;
     justify-content: space-evenly;
-
 }
 .headerLoginBtn {
     flex-shrink: 0;
@@ -213,7 +217,7 @@ nav {
     align-items: center;
     width: 100px;
     background-color: rgb(24, 104, 24);
-    height: 60%;
+    height: 40px;
     color: white;
     border: none;
     border-radius: 5px;
@@ -222,10 +226,10 @@ nav {
     display: flex;
     justify-content: center;
     align-items: center;
-    width: 60px;
+    width: auto;
     border: 1px solid forestgreen;
     background-color: white;
-    height: 60%;
+    height: 40px;
     color: forestgreen;
     border-radius: 5px;
 }
